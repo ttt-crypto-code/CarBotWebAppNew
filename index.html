@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarBot Web App</title>
+    <style>
+        body { font-family: Arial; background: #f0f0f0; text-align: center; margin: 0; padding: 20px; }
+        h1 { color: #333; }
+        button { padding: 10px 20px; background: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #45a049; }
+    </style>
+</head>
+<body>
+    <h1>CarBot: Добро пожаловать!</h1>
+    <button onclick="alert('Кейс скоро будет!')">Нажми меня</button>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script>const tg = window.Telegram.WebApp; tg.ready();</script>
+</body>
+</html>
